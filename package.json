@@ -1,0 +1,22 @@
+{
+  "name": "who-hires-intl-students",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node --experimental-strip-types scripts/build-data.ts",
+    "dev": "vite --host 127.0.0.1",
+    "build": "npm run build:data && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "npm run build"
+  },
+  "dependencies": {
+    "fuse.js": "latest",
+    "read-excel-file": "^9.0.9"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}
